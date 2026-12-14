@@ -20,6 +20,8 @@ import { removeBackgroundLocally } from "./background.js";
   const A4_MM = { w: 210, h: 297 };
   const PHOTO_SIZES = {
     "35x45": { w: 35, h: 45 },
+    "35x35": { w: 35, h: 35, displayInCm: true },
+    "20x20": { w: 20, h: 20, displayInCm: true },
     "40x40": { w: 40, h: 40 },
     "30x50": { w: 30, h: 50 },
     "35x50": { w: 35, h: 50 },
